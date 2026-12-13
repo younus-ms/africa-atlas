@@ -1,0 +1,8 @@
+# raw downloads are re-fetched by `npm run fetch`; only the built data is versioned
+data/raw/
+node_modules/
+.DS_Store
+
+# the APK build works from dist/africa-atlas.html and writes these itself
+android/build/
+android/app/src/main/assets/atlas.html
