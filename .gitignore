@@ -6,3 +6,7 @@ node_modules/
 # the APK build works from dist/africa-atlas.html and writes these itself
 android/build/
 android/app/src/main/assets/atlas.html
+
+# the APK is published through the Drive folder, not committed here
+android/dist/*.apk
+android/dist/*.idsig

@@ -165,7 +165,7 @@ npm run bundle    # يبني dist/africa-atlas.html
 بسيطة، و**بلا أي صلاحية في البيان** (لا `INTERNET` أصلًا، فالادعاء بأنه يعمل بلا إنترنت بنيوي لا وعد فقط).
 ملء الشاشة، وزر الرجوع في النظام يغلق النافذة المفتوحة أو يلغي التحديد أولًا ثم يخرج من التطبيق.
 
-- الملف: `android/dist/africa-atlas.apk` — **285 كيلوبايت**.
+- الملف: `africa-atlas.apk` — **285 كيلوبايت**، منشور في مجلد Drive باسم «أطلس أفريقيا» وليس داخل المستودع.
 - الصلاحيات: **لا شيء**.
 - `minSdk 21` و`targetSdk 34`، الحزمة `com.younus.africaatlas`.
 - البناء من المصدر: `cd android && ANDROID_HOME=~/android ./build.sh` (aapt2 + javac + d8 + apksigner، بلا Gradle).
@@ -320,7 +320,7 @@ A thin WebView shell around the same atlas file: `assets/atlas.html` inside the 
 structural rather than a promise. Fullscreen, and the system back button closes an open dialog or
 clears the selection first, then leaves the app.
 
-- File: `android/dist/africa-atlas.apk` — **285 KB**.
+- File: `africa-atlas.apk` — **285 KB**, published in the Drive folder "أطلس أفريقيا" (not committed to this repository).
 - Permissions: **none**.
 - `minSdk 21`, `targetSdk 34`, package `com.younus.africaatlas`.
 - Build from source: `cd android && ANDROID_HOME=~/android ./build.sh` (aapt2 + javac + d8 + apksigner, no Gradle).
